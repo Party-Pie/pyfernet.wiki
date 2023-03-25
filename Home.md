@@ -23,7 +23,9 @@ If you're looking to **contribute** to this section of the repository, there are
 * The text must be about things regarding this repository in any way
 
 * **Do not write misleading or confusing texts**  
+
 * If you're **fixing a text**, start your edit message with: FIX
+
 <br>
 
 If you've got any questions, email me: p4rtypi5@gmail.com
