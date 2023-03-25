@@ -1,0 +1,2 @@
+## Terminology  
+#### This page will be used to store words, their meaning and uses to guide those who wish to contribute to pyfernet, may be confused when looking at the code or are looking to learn stuff about pyfernet
